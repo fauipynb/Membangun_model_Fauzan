@@ -1,0 +1,48 @@
+artifact_path: file:///D:/Submission_MSML_Fauzan/Membangun_model/mlruns/1/models/m-9215206d749e4784af9aabe44493cfd4/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.15
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.13.0
+model_id: m-9215206d749e4784af9aabe44493cfd4
+model_size_bytes: 5483507
+model_uuid: m-9215206d749e4784af9aabe44493cfd4
+prompts: null
+run_id: dd9b61dddbcf4254a65b7638c32464a3
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "battery_power", "required": true}, {"type":
+    "double", "name": "blue", "required": true}, {"type": "double", "name": "clock_speed",
+    "required": true}, {"type": "double", "name": "dual_sim", "required": true}, {"type":
+    "double", "name": "fc", "required": true}, {"type": "double", "name": "four_g",
+    "required": true}, {"type": "double", "name": "int_memory", "required": true},
+    {"type": "double", "name": "m_dep", "required": true}, {"type": "double", "name":
+    "mobile_wt", "required": true}, {"type": "double", "name": "n_cores", "required":
+    true}, {"type": "double", "name": "pc", "required": true}, {"type": "double",
+    "name": "px_height", "required": true}, {"type": "double", "name": "px_width",
+    "required": true}, {"type": "double", "name": "ram", "required": true}, {"type":
+    "double", "name": "sc_h", "required": true}, {"type": "double", "name": "sc_w",
+    "required": true}, {"type": "double", "name": "talk_time", "required": true},
+    {"type": "double", "name": "three_g", "required": true}, {"type": "double", "name":
+    "touch_screen", "required": true}, {"type": "double", "name": "wifi", "required":
+    true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-06-09 00:02:09.363630'
